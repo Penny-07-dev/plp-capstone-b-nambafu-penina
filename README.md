@@ -54,3 +54,21 @@ To be completed as project files are created.
 ## 11. How to Run
 
 Installation and notebook execution instructions will be added when the project is complete.
+
+## 11. How to Run
+
+1. Clone or download this GitHub repository.
+2. Install the required Python packages:
+
+   `pip install -r requirements.txt`
+
+3. Open the notebooks folder in Google Colab or Jupyter Notebook.
+4. Run the notebooks in numerical order.
+5. Run `03_analysis.ipynb` after the earlier analysis steps are complete.
+6. Review the KPI scorecard and statistical test results.
+7. Open `reports/executive_summary.pdf` to read the executive findings.
+
+## 12. Project Deliverables
+
+- `notebooks/03_analysis.ipynb` – KPI scorecard and statistical analysis.
+- `reports/executive_summary.pdf` – Executive summary report.
