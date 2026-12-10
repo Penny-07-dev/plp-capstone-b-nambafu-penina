@@ -72,3 +72,26 @@ Installation and notebook execution instructions will be added when the project 
 
 - `notebooks/03_analysis.ipynb` – KPI scorecard and statistical analysis.
 - `reports/executive_summary.pdf` – Executive summary report.
+
+- ## How to Run the Project
+
+1. Open the GitHub repository.
+2. Download or clone the repository to your computer.
+3. Install the required Python libraries using:
+
+   pip install -r requirements.txt
+
+4. Open the notebooks folder.
+5. Run the notebooks in numerical order.
+6. Run `03_analysis.ipynb` to view the KPI scorecard and statistical test.
+7. Open `reports/executive_summary.pdf` to read the project summary.
+
+## Key Analysis
+
+The project examines customer activity, retention, revenue trends and acquisition channels. A chi-square test was used to investigate whether acquisition channel is associated with customer activity status.
+
+The test did not find sufficient statistical evidence of an association at the 5% significance level (p-value = 0.383874).
+
+## Project Status
+
+The analysis notebook, executive summary and project documentation are included in this repository.
